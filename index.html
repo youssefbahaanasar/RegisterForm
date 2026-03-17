@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./Css/style.css" />
+    <title>SignUp Form</title>
+  </head>
+  <body>
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Registration</legend>
+
+        <input
+          type="text"
+          id="fullName"
+          name="fullName"
+          minlength="3"
+          maxlength="50"
+          placeholder="Enter your full name"
+          required
+        />
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          autocomplete="email"
+          placeholder="example@email.com"
+        />
+
+        <input
+          type="password"
+          id="password"
+          name="password"
+          minlength="8"
+          required
+          placeholder="create password"
+        />
+
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="+20 123 456 789"
+        />
+
+        <input
+          type="url"
+          id="webLink"
+          name="githupLink"
+          placeholder="Git-hup Link optional*"
+        />
+
+        <input
+          type="date"
+          id="bDate"
+          name="birthDate"
+          min="1926-01-01"
+          max="2008-12-31"
+          required
+        />
+
+        <div class="">
+          Gender:
+          <input type="radio" id="male" name="gender" value="Male" required />
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="Female" />
+          <label for="female">Female</label>
+          <input type="radio" id="other" name="gender" value="Other" />
+          <label for="other">Other</label>
+        </div>
+
+        <div class="">
+          <input
+            type="checkbox"
+            id="newsletter"
+            name="subNews"
+            value="subscribe"
+          />
+          <label for="newsletter" style="color: #4f4f4f;">I want to subscribe to newsletter</label>
+        </div>
+
+        <select name="country" id="country" required>
+          <option value="">Country</option>
+          <option value="eg">Egypt</option>
+          <option value="fr">France</option>
+          <option value="engl">England</option>
+          <option value="gr">Germany</option>
+        </select>
+
+        <input
+          list="language"
+          name="fav-lang"
+          placeholder="Favorite Language"
+          required
+        />
+        <datalist id="language">
+          <option value="Arabic"></option>
+          <option value="English"></option>
+          <option value="Frensh"></option>
+          <option value="Italian"></option>
+        </datalist>
+
+        <div class="">
+          <button id="submit" type="submit">Register</button>
+          <button type="reset">clear form</button>
+        </div>
+      </fieldset>
+    </form>
+  </body>
+</html>
